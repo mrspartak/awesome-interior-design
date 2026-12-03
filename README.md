@@ -197,6 +197,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Floor Planner](https://floorplanner.com/) — Easy-to-use browser-based floor plan creator, free tier available
 
 #### Measurement Tools & Calculators
+  - [Gallery Row Spacing Plan](https://kit.chcbz.net/tools/gallery-row-layout/) — Calculate equal gaps for a row of mixed-width frames with independent end margins and download the positions; free, no account.
   - [Wall Area Calculator](https://mystofa.com/tools/room-wall-area-calculator) — Measure walls, subtract doors and windows, and plan material quantities accurately
   - [Paint Calculator](https://mystofa.com/tools/wall-paint-calculator) — Instant paint quantity estimates for any room size
 - Design inspiration
