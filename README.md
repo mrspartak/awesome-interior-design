@@ -160,7 +160,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Cedreo](https://cedreo.com/) - 3D home design software specifically for professionals
 - [Live Home 3D](https://www.livehome3d.com/) - Intuitive home design software for Mac and Windows
 - [Floor Planner](https://floorplanner.com/) - Easy-to-use online floor plan creator
-  
+- [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser 2D/3D floor plan CAD with sketch-to-CAD tracing, AutoCAD DXF import/export, and 3D STL/OBJ export  
 #### ⚡ Project Management
 - [Asana](https://asana.com/) - Project and task management for design teams
 - [Trello](https://trello.com/) - Visual collaboration tool for project organization
