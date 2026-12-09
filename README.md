@@ -151,6 +151,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Corona Renderer](https://www.chaos.com/corona) - High-performance photorealistic renderer
 - [D5 Render](https://www.d5render.com/) - Real-time rendering engine with AI-enhanced features
 - [KeyShot](https://www.keyshot.com/) - Easy-to-use rendering software popular for furniture visualization
+- [Prewalk](https://prewalk.co/) - Browser-based 360° virtual tours from interior renders and 360 photos, with a free plan and VR viewing
   
 #### 📐 Space Planning & Floor Plans
 - [RoomSketcher](https://www.roomsketcher.com/) - Online floor plan and home design tool
