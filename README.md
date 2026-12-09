@@ -182,6 +182,7 @@ This repository aims to be the ultimate collection of interior design resources.
 
 #### 🤖 AI Interior Design Tools
 - [myStofa Studio](https://studio.mystofa.com) — AI interior design consultation: describe your space and style, get a personalized design concept with layout, color palette, materials, and furniture recommendations, grounded in data from 200,000+ style quiz users
+- [Mint Modeler & Free 3D Models](https://mint.gg/free-3d-models) — AI 3D model generator (text/image to textured GLB) and 8,500+ free CC0 downloadable 3D furniture, decor, and interior props ready for Blender, Three.js, and architectural visualization.
 
   
 ### 📱 Apps & Online Tools
