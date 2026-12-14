@@ -268,6 +268,7 @@ This repository aims to be the ultimate collection of interior design resources.
 #### 📈 Business Tools & Calculators
 - [Flat Fee Calculator — Mydoma Studio](https://mydomastudio.com/blog/flat-fee-calculator/) — Free template to calculate transparent flat-fee pricing for design projects
 - [Interior Design Cost Calculator — Foyr](https://foyr.com/interior-design-cost-calculator/) — Online budget and fee estimator for residential design projects
+- [Countertop Cost Calculator — SlabQuote](https://slabquote.pages.dev/kitchen-countertop-cost-calculator) — Free, no-sign-up countertop estimate for a kitchen: how many 126×63 in slabs the pieces need with kerf and rotation, the offcut left on every slab, and the cost and client price at a chosen margin (commercial resource: the calculator is free, the SlabQuote studio app is a paid upgrade)
 - [ASID MN Costs & Fees Guide](https://mn.asid.org/costs) — ASID chapter guide explaining typical fee models and cost ranges for clients
 - [Interior Design Fee Structures Guide — IDBS Online](https://www.idbs.online/interior-design-fee-structures-complete-guide/) — Comprehensive overview of all fee models with pros, cons, and examples
 - [Interior Design Costs 2026 — HomeGuide](https://homeguide.com/costs/interior-designer-cost) — Current national data on designer hourly rates, flat fees, and project costs
