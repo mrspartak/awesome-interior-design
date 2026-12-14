@@ -53,11 +53,11 @@ This repository aims to be the ultimate collection of interior design resources.
 
 ### ⭐ Featured Designers
 
-- [Design Labodina](https://labodina.com/) — Sophisticated interior design studio based in Amsterdam, delivering bespoke residential design across the EU. Specializes in Japandi, Quiet Luxury, and Mid-Century Modern aesthetics.
-  - [Portfolio: Contemporary Family Haven, Amsterdam](https://labodina.com/portfolio/22-Contemporary-Family-Haven-Full-Scale-Apartment-Transformation-in-Frankendael-Amsterdam) — Full-scale apartment transformation blending minimalist Scandinavian design in Frankendael, Amsterdam
-  - [Portfolio: Alabama Japandi Retreat](https://labodina.com/portfolio/31-Alabama-Japandi-Retreat-Remote-Design-for-Modern-Minimalist-Living) — Remote design project for modern minimalist living
-  - [Blog: Notes of an Interior Designer](https://labodina.com/blog/category/10-notes-of-an-interior-designer) — Practical design insights from a professional Amsterdam-based interior designer
-  - [Shop](https://shop.labodina.com/) — Curated interior design products
+- [Design Labodina](https://labodina.com/en) — Interior designer in Amsterdam: room-by-room interior design with a 3D design and an exact shopping list, plus interior and colour advice at home or online.
+  - [Portfolio](https://labodina.com/en/portfolio) — Rooms redesigned in Houten and Muiden
+  - [Portfolio: Kitchen-dining-living room in Houten](https://labodina.com/en/portfolio/kitchen-dining-living-houten) — A family home redesigned with warm wood, soft fabrics and a calmer feel
+  - [Portfolio: Living-dining-kitchen room in Muiden](https://labodina.com/en/portfolio/living-dining-kitchen-muiden) — An open kitchen-living room made warmer and better suited to everyday life
+  - [Shop the Look](https://labodina.com/en/shop-the-look) — Designed rooms ready to recreate, with the 3D design, implementation cost and a shopping list
 
 ### 📚 Design Fundamentals
 
@@ -216,11 +216,6 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Houzz Pro Learn](https://pro.houzz.com/pro-learn/blog/) — Business and design tutorials written for professional interior designers
 
 #### Design Blogs
-  - [Design Labodina Blog](https://labodina.com/blog/category/10-notes-of-an-interior-designer) — Practical design insights and guides from an Amsterdam-based interior design professional
-  - [Quiet Luxury: The Art of Understated Elegance](https://labodina.com/blog/post/270-Quiet-Luxury-The-Art-of-Understated-Elegance-in-Interior-Design) — In-depth guide to the quiet luxury design aesthetic
-  - [Old Money Interiors: A Classic and Timeless Design Style](https://labodina.com/blog/post/269-Old-Money-Interiors-A-Classic-and-Timeless-Design-Style) — Guide to classic, refined interior aesthetics
-  - [Wood in Interior Design](https://labodina.com/blog/post/262-Wood-in-Interior-Design-How-to-Enjoy-Your-Home-to-the-Fullest) — How to incorporate wood for warm, inviting spaces
-  - [Reviving Mid-Century Modern Design](https://labodina.com/blog/post/251-Reviving-the-Creativity-of-1940s-60s-Designers-in-Modern-Mid-Century-Modern-Interiors) — Bringing 1940s–60s creativity into contemporary interiors
 - [Apartment Therapy](https://www.apartmenttherapy.com/) — Award-winning home decor and design community with guides for every room and style
 
 #### YouTube Channels
