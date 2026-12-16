@@ -182,6 +182,7 @@ This repository aims to be the ultimate collection of interior design resources.
 
 #### 🤖 AI Interior Design Tools
 - [myStofa Studio](https://studio.mystofa.com) — AI interior design consultation: describe your space and style, get a personalized design concept with layout, color palette, materials, and furniture recommendations, grounded in data from 200,000+ style quiz users
+- [Klarviz](https://klarviz.app) — AI-powered visualization for garden, kitchen and home renovation: upload a photo of your space, describe your vision, and see a professional before/after visualization in seconds
 
   
 ### 📱 Apps & Online Tools
