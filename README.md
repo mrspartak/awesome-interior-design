@@ -199,6 +199,7 @@ This repository aims to be the ultimate collection of interior design resources.
 #### Measurement Tools & Calculators
   - [Wall Area Calculator](https://mystofa.com/tools/room-wall-area-calculator) — Measure walls, subtract doors and windows, and plan material quantities accurately
   - [Paint Calculator](https://mystofa.com/tools/wall-paint-calculator) — Instant paint quantity estimates for any room size
+  - [Stone Oz Slab Calculator](https://stoneoz.com/how-many-slabs-calculator/) — Free, no-signup countertop slab layout: enter counter runs and islands, see how many stone or quartz slabs they take, drawn on real slab sizes, with seams and square footage
 - Design inspiration
   - [Room & Space Design Ideas](https://mystofa.com/rooms) — Browse curated design ideas for every room type
 - Interior style quizzes
