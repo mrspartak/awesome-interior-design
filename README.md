@@ -69,6 +69,7 @@ This repository aims to be the ultimate collection of interior design resources.
 #### Color Theory & Psychology
 - [Psychology of Color in Interior Design — Foyr](https://foyr.com/learn/psychology-of-colors-in-interior-design/) — How hues influence mood, from calming blues to energizing reds
 - [Color Psychology in Interior Design — The Interior Design Institute](https://www.theinteriordesigninstitute.com/us/en/blog-power-of-color-psychology-in-design) — The power of color psychology with inspiring ideas from certified educators
+- [Color Temperature Kelvin Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin/) - Free interactive 1000K to 15000K chart computed from Planck's law, with candle, tungsten and daylight presets, a white-balance preview and hex values for every step, plus a note on why two lamps rated 4000K can render fabric and skin differently.
 - [How to Choose a Paint Finish — Benjamin Moore](https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/choosing-paint-finish) — Authoritative guide to selecting finishes from matte to high-gloss by room
 
 #### Space Planning Basics
