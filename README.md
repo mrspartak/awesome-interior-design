@@ -197,8 +197,9 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Floor Planner](https://floorplanner.com/) — Easy-to-use browser-based floor plan creator, free tier available
 
 #### Measurement Tools & Calculators
-  - [Wall Area Calculator](https://mystofa.com/tools/room-wall-area-calculator) — Measure walls, subtract doors and windows, and plan material quantities accurately
   - [Paint Calculator](https://mystofa.com/tools/wall-paint-calculator) — Instant paint quantity estimates for any room size
+  - [Tile Calculator](https://diycalculator.org/tile-calculator/) — Free browser calculator for estimating tile and box counts from room dimensions, tile size, and a waste allowance.
+  - [Wall Area Calculator](https://mystofa.com/tools/room-wall-area-calculator) — Measure walls, subtract doors and windows, and plan material quantities accurately
 - Design inspiration
   - [Room & Space Design Ideas](https://mystofa.com/rooms) — Browse curated design ideas for every room type
 - Interior style quizzes
