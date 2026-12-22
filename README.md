@@ -199,6 +199,7 @@ This repository aims to be the ultimate collection of interior design resources.
 #### Measurement Tools & Calculators
   - [Wall Area Calculator](https://mystofa.com/tools/room-wall-area-calculator) — Measure walls, subtract doors and windows, and plan material quantities accurately
   - [Paint Calculator](https://mystofa.com/tools/wall-paint-calculator) — Instant paint quantity estimates for any room size
+  - [HomeSizeLab Tools](https://homesizelab.com/tools/) — 13 free home-sizing calculators for TV viewing distance, rug size, dining layout, ceiling fans and furniture fit. Commercial site; tools are free, no signup required.
 - Design inspiration
   - [Room & Space Design Ideas](https://mystofa.com/rooms) — Browse curated design ideas for every room type
 - Interior style quizzes
