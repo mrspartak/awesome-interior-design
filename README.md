@@ -117,6 +117,7 @@ This repository aims to be the ultimate collection of interior design resources.
 
 #### Furniture Arrangement Guides
 - [10 Furniture Placement Rules to Live By — Apartment Therapy](https://www.apartmenttherapy.com/furniture-placement-rules-254510) — Practical rules covering traffic clearances, conversation distance, and focal points
+- [How to Choose a Living Room Rug Size — Decor Lookbook](https://decorlookbook.com/living-room/how-to-choose-a-living-room-rug-size/) — Worked example using sofa width and furniture placement to compare rug sizes (free guide, commercial publisher).
 - [Living Room Layout Guide — Ventura Interiors](https://venturainteriors.com/blog/how-to-plan-your-living-room-layout-designer-rules-you-should-follow/) — Designer rules for anchoring seating, defining zones, and creating balance
 - [How to Get Your Furniture Arrangement Right — Houzz](https://www.houzz.com/magazine/how-to-get-your-furniture-arrangement-right-stsetivw-vs~18262852) — Houzz editorial guide with real room examples and spacing guidance
 
