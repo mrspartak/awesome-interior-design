@@ -190,6 +190,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Benjamin Moore Color Portfolio App](https://www.benjaminmoore.com/en-us/color-portfolio-paint-matching-app) — Visualize paint colors in your space via AR and match any color with ColorReader
 - [Sherwin-Williams ColorSnap Visualizer](https://www.sherwin-williams.com/en-us/color/color-tools/color-visualizer) — Explore 1,700 colors in real time with AR and save custom palettes
 - [Adobe Color](https://color.adobe.com/) — Free browser-based color wheel, palette builder, and harmony rule explorer
+- [LRV Paint Lookup](https://airoomvisualizer.com/lrv-paint) — Open-source (MIT) CIE relative luminance calculator and 500-shade Sherwin-Williams, Benjamin Moore, and Behr paint LRV reference with room-exposure guidance
 
 #### Room Planners
 - [RoomSketcher](https://www.roomsketcher.com/) — Online floor plan and home design tool with 3D walkthroughs
