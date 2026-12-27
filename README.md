@@ -97,6 +97,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [3D Textures](https://3dtextures.me/) — Free seamless PBR textures compatible with Blender, Unreal, Unity, and other tools
 - [FreePBR](https://freepbr.com/) — 600+ free PBR texture maps for photorealistic 3D rendering
 - [Poliigon — Free Textures](https://www.poliigon.com/textures/free) — High-quality free PBR textures for Blender, 3ds Max, Cinema 4D, and Maya
+- [Repeatfolio](https://pankov-d.github.io/offline-helpers/tiles/) — Check where wallpaper tile edges meet at 1:1 in the browser. Free single-tile preview, optional commercial edition for comparison sheets ($17 once).
 
 #### Finish Guides
 - [Paint Sheen Guide — Sherwin-Williams](https://www.sherwin-williams.com/en-us/project-center/paint-sheen-guide) — Authoritative guide on when to use flat, eggshell, satin, semi-gloss, or gloss finishes
