@@ -161,6 +161,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Live Home 3D](https://www.livehome3d.com/) - Intuitive home design software for Mac and Windows
 - [Floor Planner](https://floorplanner.com/) - Easy-to-use online floor plan creator
 - [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser 2D/3D floor plan CAD with sketch-to-CAD tracing, AutoCAD DXF import/export, and 3D STL/OBJ export  
+- [Floorprint](https://apps.apple.com/app/id6832556551) - Commercial iPhone app that scans rooms with LiDAR and draws floor plans with wall lengths; plans, a furniture fit check and room PDFs are free, DXF is a one-time purchase
 #### ⚡ Project Management
 - [Asana](https://asana.com/) - Project and task management for design teams
 - [Trello](https://trello.com/) - Visual collaboration tool for project organization
