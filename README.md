@@ -142,6 +142,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Blender](https://www.blender.org/) - Free, open-source 3D creation suite with powerful modeling and rendering capabilities
 - [Rhinoceros 3D](https://www.rhino3d.com/) - Professional 3D modeling software popular for furniture design
 - [ArchiCAD](https://graphisoft.com/solutions/archicad) - BIM software with robust interior design capabilities
+- [Xiaoer Omia](https://xiaoeromia.com/autocad-viewer) - (Commercial, free tier) Local macOS/Windows viewer for 2D DWG/DXF (layers, vector PDF), STEP, SKP, 3DM, GH, BLEND & CDR without uploads; 5 shared pro files free, $19.90 once
 
 #### 🎨 Rendering & Visualization
 - [V-Ray](https://www.chaos.com/vray) - Professional rendering solution for photorealistic visualizations
