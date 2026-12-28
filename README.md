@@ -153,6 +153,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [KeyShot](https://www.keyshot.com/) - Easy-to-use rendering software popular for furniture visualization
   
 #### 📐 Space Planning & Floor Plans
+- [Room Scanner](https://roomscanner.app/) - Trace a sketch or enter measurements to create 2D and 3D floor plans without LiDAR (commercial, free to start).
 - [RoomSketcher](https://www.roomsketcher.com/) - Online floor plan and home design tool
 - [Planner 5D](https://planner5d.com) - Online interior design tool with AR capabilities
 - [SmartDraw](https://www.smartdraw.com/) - Floor plan and diagram creation software
