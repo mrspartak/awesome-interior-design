@@ -176,6 +176,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Houzz Pro](https://pro.houzz.com) - Business and project management platform with 3D visualization tools
 - [Material Bank](https://www.materialbank.com/) - Material sampling and procurement platform
 - [Spoak](https://www.spoak.com) - Design tool suite with product sourcing and mood boards
+- [Refto](https://refto.one/app/compare/milanote) - Mac library for room photos, material samples, PDFs and product pages, searchable by what they show (commercial: 15-day trial, then a one-time purchase)
 - [Adobe Color](https://color.adobe.com/) - Free color palette creation and exploration tool
 - [Colormind](http://colormind.io/) - AI-powered color palette generator
 - [Interior Design Quiz](https://mystofa.com/quizes/design-test) - Quiz to find your clients interior design style preferences
