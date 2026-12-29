@@ -175,6 +175,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [magicplan](https://www.magicplan.app) - Floor plan creation and estimation app using AR
 - [Houzz Pro](https://pro.houzz.com) - Business and project management platform with 3D visualization tools
 - [Material Bank](https://www.materialbank.com/) - Material sampling and procurement platform
+- [Moodboard.art Room Board](https://moodboard.art/templates/room-moodboard) - Free browser template for comparing furniture cutouts, finish swatches and source links on a printable room board.
 - [Spoak](https://www.spoak.com) - Design tool suite with product sourcing and mood boards
 - [Adobe Color](https://color.adobe.com/) - Free color palette creation and exploration tool
 - [Colormind](http://colormind.io/) - AI-powered color palette generator
