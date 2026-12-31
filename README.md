@@ -197,7 +197,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Floor Planner](https://floorplanner.com/) — Easy-to-use browser-based floor plan creator, free tier available
 
 #### Measurement Tools & Calculators
-  - [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) - Free room sizing calculators for rugs, curtains, paint and wallpaper, with the method and a worked example on each page. No sign-up. (Commercial publication, calculators free.)
+  - [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) —  Free room sizing calculators for rugs, curtains, paint and wallpaper, with the method and a worked example on each page. No sign-up. (Commercial publication, calculators free.)
 - [Wall Area Calculator](https://mystofa.com/tools/room-wall-area-calculator) — Measure walls, subtract doors and windows, and plan material quantities accurately
   - [Paint Calculator](https://mystofa.com/tools/wall-paint-calculator) — Instant paint quantity estimates for any room size
 - Design inspiration
