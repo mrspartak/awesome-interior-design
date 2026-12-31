@@ -87,6 +87,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [Interior Color Guide](https://mystofa.com/colors) — Extensive library of interior design colors with curated palettes and combinations
 - [Greige Color Palette](https://mystofa.com/colors/greige) — The versatile grey-beige blend popular in contemporary neutral interiors
 - [Adobe Color](https://color.adobe.com/) — Free color wheel, palette generator, and accessibility checker from Adobe
+- [Sanzo Wada Color Combinations](https://sanzowada.art/combos/) — Free catalog of 348 combinations and 159 colors from the 1933 Japanese book, with HEX, RGB, CMYK and nearest NCS/RAL codes; recoloring your own room photo needs a free account (daily limit, paid extras)
 
 #### Material Libraries
 - [Architextures](https://architextures.org/) — Procedural seamless texture library for architects; dimensions, colors & patterns all editable
