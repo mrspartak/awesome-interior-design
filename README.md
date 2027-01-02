@@ -284,6 +284,7 @@ This repository aims to be the ultimate collection of interior design resources.
 - [F. Schumacher & Co.](https://schumacher.com/) — Premier to-the-trade designer resource for fabric, wallpaper, trim, and furniture
 - [Thibaut](https://www.thibautdesign.com/) — Designer wallpaper, fabric, rugs, and furniture collections for trade professionals
 - [Fabricut](https://www.fabricut.com/) — One of the largest trade distributors of fabrics, wallcoverings, trimmings, and rugs
+- [Fringe Interior](https://www.fringeinterior.com/) — Free AI search over 1.3 million furniture, lighting and finishes products: describe a piece or upload a photo, compare dimensions and materials, export to Excel
 - [Material Bank](https://www.materialbank.com/) — Next-day material sampling platform aggregating hundreds of design brands in one order
 
 ## Contributing
